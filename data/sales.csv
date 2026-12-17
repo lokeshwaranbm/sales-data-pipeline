@@ -1,0 +1,21 @@
+sale_id,product_name,quantity,unit_price,sale_date
+1,Laptop,1,75000.00,2026-12-01
+2,Wireless Mouse,2,850.50,2026-12-01
+3,Mechanical Keyboard,1,3200.00,2026-12-02
+4,27-inch Monitor,1,18500.00,2026-12-02
+5,USB-C Hub,1,2400.00,2026-12-03
+6,Noise Cancelling Headphones,1,12500.00,2026-12-03
+7,Laptop,2,75000.00,2026-12-04
+8,Webcam,1,3500.00,2026-12-05
+9,Wireless Mouse,3,850.50,2026-12-06
+10,Desk Lamp,2,1500.00,2026-12-07
+11,External SSD 1TB,1,6800.00,2026-12-08
+12,Mechanical Keyboard,2,3200.00,2026-12-09
+13,Noise Cancelling Headphones,1,12500.00,2026-12-10
+14,USB-C Hub,2,2400.00,2026-12-11
+15,27-inch Monitor,2,18500.00,2026-12-12
+16,Webcam,2,3500.00,2026-12-13
+17,External SSD 1TB,1,6800.00,2026-12-14
+18,Desk Lamp,1,1500.00,2026-12-15
+19,Laptop Stand,1,1800.00,2026-12-16
+20,Wireless Mouse,1,850.50,2026-12-17
